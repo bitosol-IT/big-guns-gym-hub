@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep all gym-specific copy, contact details, hours, page data, image references, and SEO content in `src/data/business.json`; pages, navigation, and metadata derive from it so reuse only requires changing that file.

@@ -1,0 +1,156 @@
+{
+  "name": "Big Guns Gym",
+  "tagline": "[PLACEHOLDER: Add a short gym tagline]",
+  "logo": "/__l5e/assets-v1/156d4c1c-26f3-4214-966b-802b82c23e7a/biggunslogo.jpg",
+  "contact": {
+    "phone": "098156 76993",
+    "phoneDigits": "09815676993",
+    "countryCallingCode": "91",
+    "address": {
+      "streetAddress": "Pathania Building, Shingar Avenue, Chheharta",
+      "locality": "Amritsar",
+      "region": "Punjab",
+      "postalCode": "143105",
+      "countryCode": "IN",
+      "label": "Pathania Building, Shingar Avenue, Chheharta, Amritsar, Punjab 143105",
+      "localityLabel": "Chheharta, Amritsar"
+    }
+  },
+  "hours": {
+    "timeZone": "Asia/Kolkata",
+    "week": [
+      { "day": "Sunday", "open": "", "close": "", "closed": true },
+      { "day": "Monday", "open": "05:30", "close": "21:30", "closed": false },
+      { "day": "Tuesday", "open": "05:30", "close": "21:30", "closed": false },
+      { "day": "Wednesday", "open": "05:30", "close": "21:30", "closed": false },
+      { "day": "Thursday", "open": "05:30", "close": "21:30", "closed": false },
+      { "day": "Friday", "open": "05:30", "close": "21:30", "closed": false },
+      { "day": "Saturday", "open": "05:30", "close": "21:30", "closed": false }
+    ]
+  },
+  "hero": {
+    "image": "/__l5e/assets-v1/b2a1c070-7e4f-4331-8d8a-3cdcef274353/training-floor.jpg",
+    "imageAlt": "Members inside the Big Guns Gym training area",
+    "eyebrow": "[PLACEHOLDER: Add a short introductory line]"
+  },
+  "highlights": [
+    { "title": "[PLACEHOLDER: Add a gym highlight]", "detail": "[PLACEHOLDER: Add a supporting detail]" }
+  ],
+  "about": {
+    "heading": "About the gym",
+    "story": "[PLACEHOLDER: Add the gym story]",
+    "mission": "[PLACEHOLDER: Add the gym mission]",
+    "facilities": [
+      { "title": "[PLACEHOLDER: Add a facility]", "detail": "[PLACEHOLDER: Add a facility description]" }
+    ],
+    "reasonsToChooseUs": [
+      { "title": "[PLACEHOLDER: Add a reason to choose the gym]", "detail": "[PLACEHOLDER: Add a supporting detail]" }
+    ],
+    "images": [
+      { "src": "/__l5e/assets-v1/64b43ee1-5487-4dd5-a4a3-ddf85a62ebb2/gym-reception.webp", "alt": "The Big Guns Gym reception" },
+      { "src": "/__l5e/assets-v1/5949f51b-f38c-48ef-a370-4fb6d0f85289/weight-training.jpg", "alt": "Strength training at Big Guns Gym" }
+    ]
+  },
+  "programs": [
+    { "name": "Weight training", "description": "[PLACEHOLDER: Add details about weight training]", "image": "/__l5e/assets-v1/4c8f3534-141f-4823-a844-19ff396c87d2/training-spotter.jpg", "imageAlt": "A member training with a spotter" },
+    { "name": "Cardio training", "description": "[PLACEHOLDER: Add details about cardio training]", "image": "/__l5e/assets-v1/6ba0cca2-09f7-4814-913e-329d74633b6e/strength-training.jpg", "imageAlt": "Training equipment on the gym floor" },
+    { "name": "Personal training", "description": "[PLACEHOLDER: Add details about personal training]", "image": "/__l5e/assets-v1/2e3a0bdf-36d5-4331-a01d-eb3daa389163/personal-training.jpg", "imageAlt": "A trainer supporting a member during a workout" }
+  ],
+  "plans": [
+    { "name": "Monthly", "price": "[PLACEHOLDER: Add monthly price]", "features": [] },
+    { "name": "Quarterly", "price": "[PLACEHOLDER: Add quarterly price]", "features": [] },
+    { "name": "Half-yearly", "price": "[PLACEHOLDER: Add half-yearly price]", "features": [] },
+    { "name": "Yearly", "price": "[PLACEHOLDER: Add yearly price]", "features": [] }
+  ],
+  "trainers": [
+    { "name": "[PLACEHOLDER: Add trainer name]", "specialty": "[PLACEHOLDER: Add trainer specialty]", "bio": "[PLACEHOLDER: Add trainer introduction]", "image": "" }
+  ],
+  "gallery": [
+    { "src": "/__l5e/assets-v1/b2a1c070-7e4f-4331-8d8a-3cdcef274353/training-floor.jpg", "alt": "Members in the Big Guns Gym training area", "category": "Training" },
+    { "src": "/__l5e/assets-v1/4c8f3534-141f-4823-a844-19ff396c87d2/training-spotter.jpg", "alt": "A member training with a spotter", "category": "Training" },
+    { "src": "/__l5e/assets-v1/5949f51b-f38c-48ef-a370-4fb6d0f85289/weight-training.jpg", "alt": "A member lifting weights at the gym", "category": "Training" },
+    { "src": "/__l5e/assets-v1/2e3a0bdf-36d5-4331-a01d-eb3daa389163/personal-training.jpg", "alt": "A trainer supporting a member during a workout", "category": "Training" },
+    { "src": "/__l5e/assets-v1/086a0bb3-1eab-461c-9c2a-4a0f8b2af42d/gym-members.jpg", "alt": "Two members at Big Guns Gym", "category": "People" },
+    { "src": "/__l5e/assets-v1/64b43ee1-5487-4dd5-a4a3-ddf85a62ebb2/gym-reception.webp", "alt": "The Big Guns Gym reception", "category": "Inside the gym" },
+    { "src": "/__l5e/assets-v1/35788984-bd9e-4bdf-a9ef-0fc5b3970c4d/gym-signage.jpg", "alt": "Big Guns Gym sign", "category": "Inside the gym" },
+    { "src": "/__l5e/assets-v1/9324fcf6-a7fd-4156-a32a-8dd4ecf6-a143/supplements-display.jpg", "alt": "Products displayed inside the gym", "category": "Inside the gym" },
+    { "src": "/__l5e/assets-v1/6ba0cca2-09f7-4814-913e-329d74633b6e/strength-training.jpg", "alt": "A member training on gym equipment", "category": "Training" }
+  ],
+  "transformations": [
+    { "name": "[PLACEHOLDER: Add member name]", "beforeImage": "[PLACEHOLDER: Add before photo]", "afterImage": "[PLACEHOLDER: Add after photo]", "story": "[PLACEHOLDER: Add the member story]" }
+  ],
+  "testimonials": [
+    { "name": "[PLACEHOLDER: Add member name]", "quote": "[PLACEHOLDER: Add testimonial]" }
+  ],
+  "classes": [],
+  "faqs": [
+    { "question": "[PLACEHOLDER: Add a question]", "answer": "[PLACEHOLDER: Add an answer]" }
+  ],
+  "socialLinks": [
+    { "label": "[PLACEHOLDER: Add social network name]", "url": "[PLACEHOLDER: Add social profile URL]" }
+  ],
+  "policies": {
+    "privacy": { "sections": ["[PLACEHOLDER: Add the privacy policy text]"] },
+    "terms": { "sections": ["[PLACEHOLDER: Add the terms and conditions text]"] }
+  },
+  "navigation": {
+    "home": "Home", "about": "About", "programs": "Programs", "membership": "Membership",
+    "trainers": "Trainers", "gallery": "Gallery", "schedule": "Schedule",
+    "transformations": "Success stories", "bmi": "BMI calculator", "faq": "FAQ",
+    "contact": "Contact", "privacy": "Privacy policy", "terms": "Terms"
+  },
+  "ui": {
+    "actions": {
+      "joinNow": "Join now", "call": "Call", "whatsapp": "WhatsApp", "directions": "Directions",
+      "viewPrograms": "Explore programs", "viewGallery": "View gallery", "sendEnquiry": "Send enquiry",
+      "calculate": "Calculate BMI", "close": "Close", "previous": "Previous image", "next": "Next image"
+    },
+    "status": { "open": "Open now", "closed": "Closed", "checking": "Checking hours" },
+    "sections": {
+      "programs": "Training at Big Guns", "gallery": "Inside the gym", "hours": "Opening hours",
+      "location": "Find the gym", "aboutPhotos": "The training space", "highlights": "At a glance",
+      "testimonials": "Member stories", "trainers": "Meet the trainers", "plans": "Membership options",
+      "faq": "Frequently asked questions", "contact": "Get in touch", "privacy": "Privacy policy", "terms": "Terms and conditions"
+    },
+    "home": {
+      "locationPrefix": "Find us in", "programsIntro": "Choose a way to train.",
+      "galleryIntro": "A look around Big Guns Gym.", "hoursIntro": "Plan your next visit.",
+      "finalCtaTitle": "Ready to get started?", "finalCtaBody": "Call the gym or send an enquiry on WhatsApp."
+    },
+    "gallery": { "all": "All photos", "empty": "No photos are available yet." },
+    "bmi": {
+      "title": "BMI calculator", "intro": "Enter your height and weight for an adult BMI estimate.",
+      "height": "Height", "weight": "Weight", "heightUnit": "cm", "weightUnit": "kg", "result": "Your BMI",
+      "categories": {
+        "low": "Below the usual range", "healthy": "Within the usual range",
+        "high": "Above the usual range", "veryHigh": "Well above the usual range"
+      },
+      "disclaimer": "BMI is a general screening measure, not a diagnosis. It may not suit every body type."
+    },
+    "contactForm": {
+      "name": "Your name", "phone": "Your phone (optional)", "message": "What would you like to know?",
+      "namePlaceholder": "Name", "phonePlaceholder": "Phone number", "messagePlaceholder": "Tell us how we can help",
+      "messageTemplate": "Hello {businessName}, my name is {name}.{phoneLine}{messageLine}",
+      "phoneLine": " My phone number is {phone}.", "messageLine": " I would like to know: {message}",
+      "success": "Your enquiry is ready to continue in WhatsApp."
+    },
+    "footer": { "quickLinks": "Explore", "contact": "Contact", "copyright": "All rights reserved." }
+  },
+  "seo": {
+    "pages": {
+      "home": { "title": "Big Guns Gym | Gym in Chheharta, Amritsar", "description": "Visit Big Guns Gym at Pathania Building, Shingar Avenue, Chheharta, Amritsar. Open Monday to Saturday, 5:30 AM to 9:30 PM." },
+      "about": { "title": "About Big Guns Gym | Chheharta, Amritsar", "description": "Find Big Guns Gym at Pathania Building, Shingar Avenue, Chheharta, Amritsar, Punjab 143105." },
+      "programs": { "title": "Gym Programs | Big Guns Gym, Amritsar", "description": "Explore weight training, cardio training, and personal training at Big Guns Gym in Chheharta, Amritsar." },
+      "membership": { "title": "Membership Plans | Big Guns Gym, Amritsar", "description": "Contact Big Guns Gym in Chheharta, Amritsar for current membership information." },
+      "trainers": { "title": "Trainers | Big Guns Gym, Amritsar", "description": "Contact Big Guns Gym in Chheharta, Amritsar for trainer information." },
+      "gallery": { "title": "Gym Photos | Big Guns Gym, Amritsar", "description": "View photos from Big Guns Gym in Chheharta, Amritsar." },
+      "schedule": { "title": "Gym Timings | Big Guns Gym, Amritsar", "description": "Check Big Guns Gym opening hours in Chheharta, Amritsar: Monday to Saturday, 5:30 AM to 9:30 PM; Sunday closed." },
+      "transformations": { "title": "Member Stories | Big Guns Gym, Amritsar", "description": "Contact Big Guns Gym in Chheharta, Amritsar for member success stories." },
+      "bmi": { "title": "BMI Calculator | Big Guns Gym, Amritsar", "description": "Use the adult BMI calculator from Big Guns Gym in Chheharta, Amritsar." },
+      "faq": { "title": "Gym FAQs | Big Guns Gym, Amritsar", "description": "Contact Big Guns Gym in Chheharta, Amritsar with your questions." },
+      "contact": { "title": "Contact Big Guns Gym | Chheharta, Amritsar", "description": "Call Big Guns Gym at 098156 76993 or visit Pathania Building, Shingar Avenue, Chheharta, Amritsar." },
+      "privacy": { "title": "Privacy Policy | Big Guns Gym, Amritsar", "description": "Privacy information for the Big Guns Gym website in Amritsar." },
+      "terms": { "title": "Terms and Conditions | Big Guns Gym, Amritsar", "description": "Website terms and conditions for Big Guns Gym in Amritsar." }
+    }
+  }
+}

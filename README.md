@@ -1,29 +1,11 @@
-# Welcome to your Lovable project
+# Big Guns Gym website
 
-This project was built with [Lovable](https://lovable.dev).
+## Reuse this site for another gym
 
-## Build with Lovable
+Edit `src/data/business.json` to update the gym name, contact details, hours, page copy, services, plans, staff, FAQs, social links, SEO text, and image URLs. Leave unknown information empty or marked with `[PLACEHOLDER: ...]`; those sections are hidden automatically.
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+Gym photos and the logo are hosted as Lovable Assets. Replace the image URLs in the JSON with the new gym's image URLs when reusing the site. The BMI calculator and shared layout do not need gym-specific edits.
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+This project uses TanStack Start, React, and Tailwind CSS. Start the local preview with `npm run dev`.
