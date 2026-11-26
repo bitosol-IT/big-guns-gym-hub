@@ -1,7 +1,7 @@
 {
   "name": "Big Guns Gym",
   "tagline": "[PLACEHOLDER: Add a short gym tagline]",
-  "logo": "/__l5e/assets-v1/156d4c1c-26f3-4214-966b-802b82c23e7a/biggunslogo.jpg",
+  "logo": "/biggunslogo.jpg",
   "contact": {
     "phone": "098156 76993",
     "phoneDigits": "09815676993",
@@ -29,7 +29,7 @@
     ]
   },
   "hero": {
-    "image": "/__l5e/assets-v1/b2a1c070-7e4f-4331-8d8a-3cdcef274353/training-floor.jpg",
+    "image": "/training-floor.jpg",
     "imageAlt": "Members inside the Big Guns Gym training area",
     "eyebrow": "[PLACEHOLDER: Add a short introductory line]"
   },
@@ -47,14 +47,14 @@
       { "title": "[PLACEHOLDER: Add a reason to choose the gym]", "detail": "[PLACEHOLDER: Add a supporting detail]" }
     ],
     "images": [
-      { "src": "/__l5e/assets-v1/64b43ee1-5487-4dd5-a4a3-ddf85a62ebb2/gym-reception.webp", "alt": "The Big Guns Gym reception" },
-      { "src": "/__l5e/assets-v1/5949f51b-f38c-48ef-a370-4fb6d0f85289/weight-training.jpg", "alt": "Strength training at Big Guns Gym" }
+      { "src": "/gym-reception.webp", "alt": "The Big Guns Gym reception" },
+      { "src": "/weight-training.jpg", "alt": "Strength training at Big Guns Gym" }
     ]
   },
   "programs": [
-    { "name": "Weight training", "description": "[PLACEHOLDER: Add details about weight training]", "image": "/__l5e/assets-v1/4c8f3534-141f-4823-a844-19ff396c87d2/training-spotter.jpg", "imageAlt": "A member training with a spotter" },
-    { "name": "Cardio training", "description": "[PLACEHOLDER: Add details about cardio training]", "image": "/__l5e/assets-v1/6ba0cca2-09f7-4814-913e-329d74633b6e/strength-training.jpg", "imageAlt": "Training equipment on the gym floor" },
-    { "name": "Personal training", "description": "[PLACEHOLDER: Add details about personal training]", "image": "/__l5e/assets-v1/2e3a0bdf-36d5-4331-a01d-eb3daa389163/personal-training.jpg", "imageAlt": "A trainer supporting a member during a workout" }
+    { "name": "Weight training", "description": "[PLACEHOLDER: Add details about weight training]", "image": "/training-floor.jpg", "imageAlt": "A member training with a spotter" },
+    { "name": "Cardio training", "description": "[PLACEHOLDER: Add details about cardio training]", "image": "/strength-training.jpg", "imageAlt": "Training equipment on the gym floor" },
+    { "name": "Personal training", "description": "[PLACEHOLDER: Add details about personal training]", "image": "/personal-training.jpg", "imageAlt": "A trainer supporting a member during a workout" }
   ],
   "plans": [
     { "name": "Monthly", "price": "[PLACEHOLDER: Add monthly price]", "features": [] },
@@ -66,15 +66,15 @@
     { "name": "[PLACEHOLDER: Add trainer name]", "specialty": "[PLACEHOLDER: Add trainer specialty]", "bio": "[PLACEHOLDER: Add trainer introduction]", "image": "" }
   ],
   "gallery": [
-    { "src": "/__l5e/assets-v1/b2a1c070-7e4f-4331-8d8a-3cdcef274353/training-floor.jpg", "alt": "Members in the Big Guns Gym training area", "category": "Training" },
-    { "src": "/__l5e/assets-v1/4c8f3534-141f-4823-a844-19ff396c87d2/training-spotter.jpg", "alt": "A member training with a spotter", "category": "Training" },
-    { "src": "/__l5e/assets-v1/5949f51b-f38c-48ef-a370-4fb6d0f85289/weight-training.jpg", "alt": "A member lifting weights at the gym", "category": "Training" },
-    { "src": "/__l5e/assets-v1/2e3a0bdf-36d5-4331-a01d-eb3daa389163/personal-training.jpg", "alt": "A trainer supporting a member during a workout", "category": "Training" },
-    { "src": "/__l5e/assets-v1/086a0bb3-1eab-461c-9c2a-4a0f8b2af42d/gym-members.jpg", "alt": "Two members at Big Guns Gym", "category": "People" },
-    { "src": "/__l5e/assets-v1/64b43ee1-5487-4dd5-a4a3-ddf85a62ebb2/gym-reception.webp", "alt": "The Big Guns Gym reception", "category": "Inside the gym" },
-    { "src": "/__l5e/assets-v1/35788984-bd9e-4bdf-a9ef-0fc5b3970c4d/gym-signage.jpg", "alt": "Big Guns Gym sign", "category": "Inside the gym" },
-    { "src": "/__l5e/assets-v1/9324fcf6-a7fd-4156-a32a-8dd4ecf6-a143/supplements-display.jpg", "alt": "Products displayed inside the gym", "category": "Inside the gym" },
-    { "src": "/__l5e/assets-v1/6ba0cca2-09f7-4814-913e-329d74633b6e/strength-training.jpg", "alt": "A member training on gym equipment", "category": "Training" }
+    { "src": "/training-floor.jpg", "alt": "Members in the Big Guns Gym training area", "category": "Training" },
+    { "src": "/training-spotter.jpg", "alt": "A member training with a spotter", "category": "Training" },
+    { "src": "/weight-training.jpg", "alt": "A member lifting weights at the gym", "category": "Training" },
+    { "src": "/personal-training.jpg", "alt": "A trainer supporting a member during a workout", "category": "Training" },
+    { "src": "/gym-members.jpg", "alt": "Two members at Big Guns Gym", "category": "People" },
+    { "src": "/gym-reception.webp", "alt": "The Big Guns Gym reception", "category": "Inside the gym" },
+    { "src": "/gym-signage.jpg", "alt": "Big Guns Gym sign", "category": "Inside the gym" },
+    { "src": "/supplements-display.jpg", "alt": "Products displayed inside the gym", "category": "Inside the gym" },
+    { "src": "/strength-training.jpg", "alt": "A member training on gym equipment", "category": "Training" }
   ],
   "transformations": [
     { "name": "[PLACEHOLDER: Add member name]", "beforeImage": "[PLACEHOLDER: Add before photo]", "afterImage": "[PLACEHOLDER: Add after photo]", "story": "[PLACEHOLDER: Add the member story]" }
