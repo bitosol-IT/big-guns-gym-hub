@@ -67,7 +67,7 @@
   ],
   "gallery": [
     { "src": "/training-floor.jpg", "alt": "Members in the Big Guns Gym training area", "category": "Training" },
-    { "src": "/training-spotter.jpg", "alt": "A member training with a spotter", "category": "Training" },
+    { "src": "/training-spotter.jpg", "alt": "A member training with a spotter.", "category": "Training" },
     { "src": "/weight-training.jpg", "alt": "A member lifting weights at the gym", "category": "Training" },
     { "src": "/personal-training.jpg", "alt": "A trainer supporting a member during a workout", "category": "Training" },
     { "src": "/gym-members.jpg", "alt": "Two members at Big Guns Gym", "category": "People" },
