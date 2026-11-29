@@ -24,42 +24,8 @@ export function getVisiblePrograms() {
   return business.programs.filter((program) => isUsable(program.name));
 }
 
-export function isPageAvailable(page: BusinessPageKey): boolean {
-  switch (page) {
-    case "home":
-    case "bmi":
-      return true;
-    case "about":
-      return (
-        isUsable(business.about.story) ||
-        isUsable(business.about.mission) ||
-        business.about.facilities.some((facility) => isUsable(facility.title)) ||
-        business.about.reasonsToChooseUs.some((reason) => isUsable(reason.title)) ||
-        getVisibleAboutImages().length > 0
-      );
-    case "programs":
-      return getVisiblePrograms().length > 0;
-    case "membership":
-      return business.plans.some((plan) => isUsable(plan.name) && isUsable(plan.price));
-    case "trainers":
-      return business.trainers.some((trainer) => isUsable(trainer.name) && isUsable(trainer.specialty));
-    case "gallery":
-      return getVisibleGallery().length > 0;
-    case "schedule":
-      return business.hours.week.length > 0;
-    case "transformations":
-      return business.transformations.some(
-        (story) => isUsable(story.name) && isUsable(story.beforeImage) && isUsable(story.afterImage),
-      );
-    case "faq":
-      return business.faqs.some((item) => isUsable(item.question) && isUsable(item.answer));
-    case "contact":
-      return isUsable(business.contact.phone) || isUsable(business.contact.address.label);
-    case "privacy":
-      return business.policies.privacy.sections.some(isUsable);
-    case "terms":
-      return business.policies.terms.sections.some(isUsable);
-  }
+export function isPageAvailable(_page: BusinessPageKey): boolean {
+  return true;
 }
 
 export function getWhatsAppNumber(): string {

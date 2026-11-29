@@ -1,2 +1,3 @@
 - [ ] Build the JSON-driven Big Guns Gym site, routes, uploaded assets, and responsive tools.
+- [ ] Keep every requested page reachable and use the supplied photos as local files in `public/`.
 - [ ] Verify opening hours, navigation, contact actions, and responsive preview; then commit the changes.

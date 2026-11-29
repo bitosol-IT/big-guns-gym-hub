@@ -134,7 +134,12 @@
       "phoneLine": " My phone number is {phone}.", "messageLine": " I would like to know: {message}",
       "success": "Your enquiry is ready to continue in WhatsApp."
     },
-    "footer": { "quickLinks": "Explore", "contact": "Contact", "copyright": "All rights reserved." }
+    "footer": { "quickLinks": "Explore", "contact": "Contact", "copyright": "All rights reserved." },
+    "emptyPage": {
+      "title": "Need more information?",
+      "body": "Contact the gym for current details.",
+      "policy": "Policy information has not been added yet."
+    }
   },
   "seo": {
     "pages": {

@@ -8,14 +8,12 @@ import { Textarea } from "@/components/ui/textarea";
 import {
   business,
   getDirectionsUrl,
-  getMapEmbedUrl,
   getVisibleAboutImages,
   getVisibleGallery,
   getVisiblePrograms,
   getWhatsAppNumber,
   isUsable,
 } from "@/lib/business-site";
-import { formatBusinessTime } from "@/lib/business-hours";
 import { HoursList, MapPanel, SiteFrame } from "@/components/site/site-shell";
 
 function PageIntro({ title, detail }: { title: string; detail?: string }) {
@@ -40,6 +38,24 @@ function ContentSection({ title, children }: { title: string; children: React.Re
         {children}
       </div>
     </section>
+  );
+}
+
+function EmptyPageState({ policy = false }: { policy?: boolean }) {
+  return (
+    <div className="mx-auto max-w-3xl rounded-sm border border-border bg-card p-6 text-center sm:p-9">
+      <h2 className="font-display text-3xl font-bold">{business.ui.emptyPage.title}</h2>
+      <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-muted-foreground">
+        {policy ? business.ui.emptyPage.policy : business.ui.emptyPage.body}
+      </p>
+      {!policy && (
+        <Button asChild className="mt-6">
+          <a href={`https://wa.me/${getWhatsAppNumber()}`} target="_blank" rel="noreferrer">
+            {business.ui.actions.whatsapp}<ArrowRight aria-hidden="true" />
+          </a>
+        </Button>
+      )}
+    </div>
   );
 }
 
@@ -120,6 +136,7 @@ export function MembershipPage() {
               </article>
             ))}
           </div>
+          {plans.length === 0 && <EmptyPageState />}
         </ContentSection>
       </main>
     </SiteFrame>
@@ -133,14 +150,14 @@ export function TrainersPage() {
       <main>
         <PageIntro title={business.ui.sections.trainers} />
         <ContentSection title={business.navigation.trainers}>
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {trainers.length === 0 ? <EmptyPageState /> : <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {trainers.map((trainer) => (
               <article key={trainer.name} className="overflow-hidden rounded-sm border border-border bg-card">
                 {isUsable(trainer.image) && <img src={trainer.image} alt={trainer.name} className="aspect-[4/3] w-full object-cover" loading="lazy" />}
                 <div className="p-5"><h2 className="font-display text-2xl font-bold">{trainer.name}</h2><p className="mt-1 text-sm font-semibold text-primary">{trainer.specialty}</p>{isUsable(trainer.bio) && <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{trainer.bio}</p>}</div>
               </article>
             ))}
-          </div>
+          </div>}
         </ContentSection>
       </main>
     </SiteFrame>
@@ -229,7 +246,7 @@ export function TransformationsPage() {
     <SiteFrame>
       <main><PageIntro title={business.navigation.transformations} />
         <ContentSection title={business.ui.sections.testimonials}>
-          <div className="grid gap-6 md:grid-cols-2">{stories.map((story) => <article key={story.name} className="rounded-sm border border-border bg-card p-4"><div className="grid grid-cols-2 gap-2"><img src={story.beforeImage} alt={`${story.name} before`} className="aspect-[4/5] w-full rounded-sm object-cover" /><img src={story.afterImage} alt={`${story.name} after`} className="aspect-[4/5] w-full rounded-sm object-cover" /></div><h2 className="mt-4 font-display text-2xl font-bold">{story.name}</h2>{isUsable(story.story) && <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{story.story}</p>}</article>)}</div>
+          {stories.length === 0 ? <EmptyPageState /> : <div className="grid gap-6 md:grid-cols-2">{stories.map((story) => <article key={story.name} className="rounded-sm border border-border bg-card p-4"><div className="grid grid-cols-2 gap-2"><img src={story.beforeImage} alt={`${story.name} before`} className="aspect-[4/5] w-full rounded-sm object-cover" /><img src={story.afterImage} alt={`${story.name} after`} className="aspect-[4/5] w-full rounded-sm object-cover" /></div><h2 className="mt-4 font-display text-2xl font-bold">{story.name}</h2>{isUsable(story.story) && <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{story.story}</p>}</div>}
         </ContentSection>
       </main>
     </SiteFrame>
@@ -289,7 +306,7 @@ export function FAQPage() {
   const faqs = business.faqs.filter((item) => isUsable(item.question) && isUsable(item.answer));
   return (
     <SiteFrame>
-      <main><PageIntro title={business.ui.sections.faq} /><section className="section-band"><div className="mx-auto max-w-4xl space-y-3 px-4 sm:px-6 lg:px-8">{faqs.map((item) => <details key={item.question} className="group rounded-sm border border-border bg-card p-5"><summary className="cursor-pointer list-none pr-8 font-display text-xl font-bold marker:hidden">{item.question}</summary><p className="mt-4 text-sm leading-relaxed text-muted-foreground">{item.answer}</p></details>)}</div></section></main>
+      <main><PageIntro title={business.ui.sections.faq} /><section className="section-band"><div className="mx-auto max-w-4xl space-y-3 px-4 sm:px-6 lg:px-8">{faqs.length === 0 ? <EmptyPageState /> : faqs.map((item) => <details key={item.question} className="group rounded-sm border border-border bg-card p-5"><summary className="cursor-pointer list-none pr-8 font-display text-xl font-bold marker:hidden">{item.question}</summary><p className="mt-4 text-sm leading-relaxed text-muted-foreground">{item.answer}</p></details>)}</div></section></main>
     </SiteFrame>
   );
 }
@@ -350,7 +367,7 @@ export function PolicyPage({ policy }: { policy: "privacy" | "terms" }) {
   const sections = isPrivacy ? business.policies.privacy.sections : business.policies.terms.sections;
   return (
     <SiteFrame>
-      <main><PageIntro title={title} /><section className="section-band"><div className="mx-auto max-w-4xl space-y-5 px-4 sm:px-6 lg:px-8">{sections.filter(isUsable).map((section, index) => <p key={index} className="leading-relaxed text-muted-foreground">{section}</p>)}</div></section></main>
+      <main><PageIntro title={title} /><section className="section-band"><div className="mx-auto max-w-4xl space-y-5 px-4 sm:px-6 lg:px-8">{sections.filter(isUsable).length === 0 ? <EmptyPageState policy /> : sections.filter(isUsable).map((section, index) => <p key={index} className="leading-relaxed text-muted-foreground">{section}</p>)}</div></section></main>
     </SiteFrame>
   );
 }

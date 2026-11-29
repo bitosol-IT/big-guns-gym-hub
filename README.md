@@ -4,7 +4,7 @@
 
 Edit `src/data/business.json` to update the gym name, contact details, hours, page copy, services, plans, staff, FAQs, social links, SEO text, and image URLs. Leave unknown information empty or marked with `[PLACEHOLDER: ...]`; those sections are hidden automatically.
 
-Gym photos and the logo are hosted as Lovable Assets. Replace the image URLs in the JSON with the new gym's image URLs when reusing the site. The BMI calculator and shared layout do not need gym-specific edits.
+Place replacement photos and the logo in `public/`, then update their paths in the JSON (for example, `/gym-photo.jpg`). The BMI calculator and shared layout do not need gym-specific edits.
 
 ## Development
 
