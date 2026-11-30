@@ -82,7 +82,9 @@
   "testimonials": [
     { "name": "[PLACEHOLDER: Add member name]", "quote": "[PLACEHOLDER: Add testimonial]" }
   ],
-  "classes": [],
+  "classes": [
+    { "name": "[PLACEHOLDER: Add class name]", "time": "[PLACEHOLDER: Add class time]" }
+  ],
   "faqs": [
     { "question": "[PLACEHOLDER: Add a question]", "answer": "[PLACEHOLDER: Add an answer]" }
   ],

@@ -59,12 +59,12 @@ function SiteHeader() {
           </span>
         </Link>
 
-        <nav aria-label="Main navigation" className="hidden min-w-0 flex-1 items-center justify-center gap-1 overflow-x-auto lg:flex">
+        <nav aria-label="Main navigation" className="hidden min-w-0 flex-1 items-center justify-start gap-0 overflow-x-auto lg:flex">
           {links.map((item) => (
             <Link
               key={item.id}
               to={item.to}
-              className="shrink-0 px-2.5 py-2 text-sm font-semibold text-muted-foreground transition-colors hover:text-primary data-[status=active]:text-primary"
+              className="shrink-0 px-1.5 py-2 text-xs font-semibold text-muted-foreground transition-colors hover:text-primary data-[status=active]:text-primary"
             >
               {business.navigation[item.id]}
             </Link>

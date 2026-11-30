@@ -1,3 +1,5 @@
-- [ ] Build the JSON-driven Big Guns Gym site, routes, uploaded assets, and responsive tools.
-- [ ] Keep every requested page reachable and use the supplied photos as local files in `public/`.
-- [ ] Verify opening hours, navigation, contact actions, and responsive preview; then commit the changes.
+- [x] Build the JSON-driven Big Guns Gym site, routes, uploaded assets, and responsive tools.
+- [x] Keep every requested page reachable and use the supplied photos as local files in `public/`.
+- [x] Fix any current build errors and verify that every requested page opens in the preview.
+- [x] Verify opening hours, navigation, contact actions, and responsive preview; then commit the changes.
+- [ ] Remove horizontal navigation scrolling and group secondary pages in a dropdown.

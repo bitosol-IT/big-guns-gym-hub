@@ -223,6 +223,7 @@ export function GalleryPage() {
 }
 
 export function SchedulePage() {
+  const classes = business.classes.filter((item) => isUsable(item.name) && isUsable(item.time));
   return (
     <SiteFrame>
       <main>
@@ -230,7 +231,7 @@ export function SchedulePage() {
         <section className="section-band">
           <div className="mx-auto grid max-w-screen-2xl gap-10 px-4 sm:px-6 lg:grid-cols-[minmax(0,0.7fr)_minmax(0,1.3fr)] lg:px-8">
             <div><h2 className="mb-4 flex items-center gap-2 font-display text-2xl font-bold"><Clock3 className="h-5 w-5 text-primary" aria-hidden="true" />{business.ui.sections.hours}</h2><HoursList />
-              {business.classes.length > 0 && <div className="mt-8"><h2 className="mb-4 font-display text-2xl font-bold">{business.navigation.schedule}</h2><ul className="space-y-3">{business.classes.map((item) => <li key={item.name} className="rounded-sm border border-border bg-card p-4"><h3 className="font-semibold">{item.name}</h3>{isUsable(item.time) && <p className="mt-1 text-sm text-muted-foreground">{item.time}</p>}</li>)}</ul></div>}
+              {classes.length > 0 && <div className="mt-8"><h2 className="mb-4 font-display text-2xl font-bold">{business.navigation.schedule}</h2><ul className="space-y-3">{classes.map((item) => <li key={item.name} className="rounded-sm border border-border bg-card p-4"><h3 className="font-semibold">{item.name}</h3><p className="mt-1 text-sm text-muted-foreground">{item.time}</p></li>)}</ul></div>}
             </div>
             <MapPanel />
           </div>
@@ -244,9 +245,25 @@ export function TransformationsPage() {
   const stories = business.transformations.filter((story) => isUsable(story.name) && isUsable(story.beforeImage) && isUsable(story.afterImage));
   return (
     <SiteFrame>
-      <main><PageIntro title={business.navigation.transformations} />
+      <main>
+        <PageIntro title={business.navigation.transformations} />
         <ContentSection title={business.ui.sections.testimonials}>
-          {stories.length === 0 ? <EmptyPageState /> : <div className="grid gap-6 md:grid-cols-2">{stories.map((story) => <article key={story.name} className="rounded-sm border border-border bg-card p-4"><div className="grid grid-cols-2 gap-2"><img src={story.beforeImage} alt={`${story.name} before`} className="aspect-[4/5] w-full rounded-sm object-cover" /><img src={story.afterImage} alt={`${story.name} after`} className="aspect-[4/5] w-full rounded-sm object-cover" /></div><h2 className="mt-4 font-display text-2xl font-bold">{story.name}</h2>{isUsable(story.story) && <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{story.story}</p>}</div>}
+          {stories.length === 0 ? (
+            <EmptyPageState />
+          ) : (
+            <div className="grid gap-6 md:grid-cols-2">
+              {stories.map((story) => (
+                <article key={story.name} className="rounded-sm border border-border bg-card p-4">
+                  <div className="grid grid-cols-2 gap-2">
+                    <img src={story.beforeImage} alt={`${story.name} before`} className="aspect-[4/5] w-full rounded-sm object-cover" />
+                    <img src={story.afterImage} alt={`${story.name} after`} className="aspect-[4/5] w-full rounded-sm object-cover" />
+                  </div>
+                  <h2 className="mt-4 font-display text-2xl font-bold">{story.name}</h2>
+                  {isUsable(story.story) && <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{story.story}</p>}
+                </article>
+              ))}
+            </div>
+          )}
         </ContentSection>
       </main>
     </SiteFrame>
